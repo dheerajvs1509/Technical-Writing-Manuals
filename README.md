@@ -1,32 +1,33 @@
 # Technical Writing Portfolio
 
-This repository contains independent technical documentation projects created to demonstrate my technical writing skills.
+**Dheeraj V S** | Technical Writer  
+2 years of experience documenting ASML EUV and DUV systems at Capgemini.  
+[LinkedIn](https://www.linkedin.com/in/dheeraj-v-s) | [dheerajvsts400@gmail.com]
 
-## Documentation Projects
+This repository has two documentation samples that I wrote on my own. Both are task-based user guides for desktop applications.
 
-### 1. Spotify Playlist Management User Guide
+## Projects
 
-A task-based user guide covering playlist creation, editing, deletion, and privacy settings in the Spotify desktop application.
+### 1. Steam Safety and Security User Guide
+Covers profile privacy settings, reporting users, and blocking users.
 
-**Author:** DHEERAJ V S  
-**Documentation Format:** GitHub Wiki  
-**Markup Language:** Markdown
+- **Format:** PDF, published from DITA
+- **Authoring tool:** Oxygen XML Author
+- **Standard:** DITA (concept and task topics)
+- **Audience:** Steam desktop users
+- **Shows:** Reused prerequisite (conref), cross-references, highlighted screenshots, consistent UI labels
 
-[View Spotify User Guide](https://github.com/dheerajvs1509/Technical-Writing-Manuals/wiki)
+[View steam user guide (PDF)](https://github.com/dheerajvs1509/Technical-Writing-Manuals/blob/main/Steam-Manual/safety_and_security_user_guide.pdf)
 
-### 2. Steam Safety and Security User Guide
+### 2. Spotify Playlist Management User Guide
+Covers creating, editing, deleting, and managing the privacy of playlists.
 
-A user guide covering Steam profile privacy settings, blocking users, and reporting users.
+- **Format:** GitHub Wiki
+- **Authoring tool:** Markdown
+- **Audience:** Spotify desktop users
+- **Shows:** Task-based structure, warning notes, expected results, sourced privacy claims, highlighted screenshots.
 
-**Author:** DHEERAJ V S  
-**Authoring Tool:** Oxygen XML Author  
-**Documentation Standard:** DITA  
-**Output Format:** PDF
-
-[View Steam User Guide](https://github.com/dheerajvs1509/Technical-Writing-Manuals/blob/main/Steam-Manual/safety_and_security_user_guide.pdf)
+[View spotify user guide](https://github.com/dheerajvs1509/Technical-Writing-Manuals/wiki)
 
 ## Disclaimer
-
-These are unofficial technical documentation samples created for educational and portfolio purposes.
-
-They are not affiliated with, endorsed by, or sponsored by Spotify or Valve Corporation.
+These are unofficial samples for educational and portfolio purposes. They are not affiliated with, endorsed by, or sponsored by Spotify or Valve Corporation. Product names, screenshots, and trademarks belong to their owners.
