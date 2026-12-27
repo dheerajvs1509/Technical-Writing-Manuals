@@ -1,7 +1,7 @@
 # Technical Writing Portfolio
 
 **Dheeraj V S** | Technical Writer  
-2 years of experience documenting ASML EUV and DUV systems at Capgemini.  
+2.5 years of experience in documenting ASML EUV and DUV systems at Capgemini.  
 [LinkedIn](https://www.linkedin.com/in/dheeraj-v-s) | [dheerajvsts400@gmail.com]
 
 This repository has two documentation samples that I wrote on my own. Both are task-based user guides for desktop applications.
